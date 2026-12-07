@@ -1,0 +1,20 @@
+{
+  "name": "retro-tv",
+  "version": "0.1.0",
+  "description": "Plays your own TV episodes as live, always-on channels you can watch on a Samsung TV.",
+  "private": true,
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "scan": "node src/scan-only.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.2",
+    "hls.js": "^1.5.20"
+  },
+  "optionalDependencies": {
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0"
+  }
+}

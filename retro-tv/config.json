@@ -1,0 +1,16 @@
+{
+  "port": 8080,
+  "channels": [
+    {
+      "id": "toons",
+      "number": 1,
+      "name": "Toons After Dark",
+      "folder": "T:/Shows/Cartoons",
+      "order": "shuffle"
+    }
+  ],
+  "video": {
+    "height": 720,
+    "quality": 23
+  }
+}

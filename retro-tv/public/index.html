@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Retro TV</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video id="video" playsinline></video>
+
+  <div id="bug"></div>
+
+  <div id="start" class="panel">
+    <div class="logo">RETRO TV</div>
+    <div id="start-channel"></div>
+    <button id="tune" autofocus>Press OK to tune in</button>
+    <div id="start-msg" class="msg"></div>
+  </div>
+
+  <div id="banner" class="hidden">
+    <div class="row">
+      <div id="b-channel"></div>
+      <div id="b-clock"></div>
+    </div>
+    <div class="now">
+      <span class="label">NOW</span>
+      <span id="b-now"></span>
+    </div>
+    <div class="progress"><div id="b-bar"></div></div>
+    <div class="next">
+      <span class="label">NEXT</span>
+      <span id="b-next"></span>
+    </div>
+  </div>
+
+  <div id="status" class="hidden"></div>
+
+  <script src="/vendor/hls.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

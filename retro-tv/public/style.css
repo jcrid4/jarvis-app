@@ -1,0 +1,47 @@
+html, body {
+  margin: 0; height: 100%; background: #000; color: #fff; overflow: hidden;
+  font-family: "Samsung One", "Segoe UI", Arial, sans-serif;
+}
+video { position: fixed; inset: 0; width: 100%; height: 100%; background: #000; }
+.hidden { display: none !important; }
+
+.panel {
+  position: fixed; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 2.5vh;
+  background: radial-gradient(circle at center, #1d2340 0%, #05060c 70%);
+}
+.logo { font-size: 9vh; font-weight: 800; letter-spacing: .3em; color: #ffcc33; text-shadow: 0 0 3vh #ff8800; }
+#start-channel { font-size: 4vh; opacity: .85; }
+#tune {
+  font: inherit; font-size: 3.5vh; padding: 2vh 5vh; border-radius: 1.5vh;
+  border: .5vh solid #ffcc33; background: #ffcc33; color: #111; cursor: pointer;
+}
+#tune:focus { outline: none; box-shadow: 0 0 0 1vh rgba(255, 204, 51, .4); }
+.msg { font-size: 2.6vh; opacity: .8; min-height: 3vh; max-width: 70vw; text-align: center; }
+
+#bug {
+  position: fixed; top: 4vh; right: 4vw; font-size: 2.6vh; font-weight: 700;
+  opacity: .55; letter-spacing: .1em; text-shadow: 0 0 .5vh #000;
+}
+
+#banner {
+  position: fixed; left: 5vw; right: 5vw; bottom: 6vh; padding: 3vh 3vw;
+  background: linear-gradient(180deg, rgba(20, 24, 48, .92), rgba(8, 10, 22, .95));
+  border-left: 1vh solid #ffcc33; border-radius: 1.5vh;
+  box-shadow: 0 1vh 4vh rgba(0, 0, 0, .6);
+}
+#banner .row { display: flex; justify-content: space-between; font-size: 3vh; color: #ffcc33; font-weight: 700; }
+#banner .now { font-size: 4.2vh; margin-top: 1.5vh; font-weight: 700; }
+#banner .next { font-size: 2.8vh; margin-top: 1.5vh; opacity: .85; }
+#banner .label {
+  display: inline-block; min-width: 9vh; font-size: .6em; padding: .3vh 1vh; margin-right: 1.5vh;
+  background: #ffcc33; color: #111; border-radius: .6vh; text-align: center; vertical-align: middle;
+}
+#banner .next .label { background: #555; color: #fff; }
+.progress { height: .8vh; background: rgba(255, 255, 255, .2); border-radius: .4vh; margin-top: 1.5vh; }
+#b-bar { height: 100%; width: 0; background: #ffcc33; border-radius: .4vh; }
+
+#status {
+  position: fixed; top: 4vh; left: 4vw; padding: 1.5vh 2.5vw; font-size: 2.6vh;
+  background: rgba(0, 0, 0, .7); border-radius: 1vh;
+}
