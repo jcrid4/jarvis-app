@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "chatgpt": {
+      "command": "sh",
+      "args": [
+        "-c",
+        "cd tools/chatgpt-mcp && { [ -d node_modules ] || npm install --silent >/dev/null 2>&1; } && exec node server.mjs"
+      ],
+      "env": {
+        "OPENAI_API_KEY": "${OPENAI_API_KEY:-proxy-injected}",
+        "NODE_USE_ENV_PROXY": "1",
+        "NODE_NO_WARNINGS": "1"
+      }
+    }
+  }
+}
