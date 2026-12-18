@@ -15,11 +15,16 @@ OpenAI API.
 - `OPENAI_IMAGE_MODEL`: default `gpt-image-2`
 - `CHATGPT_IMAGE_DIR`: default `generated-art`
 
-## In Claude Code cloud sessions
+## In Claude Code cloud sessions (every project)
+
+The Default cloud environment's setup script installs this server into
+`/opt/chatgpt-mcp`, registers it with `claude mcp add --scope user`, and adds
+the rules from `CLAUDE.md` to `~/.claude/CLAUDE.md`. So every cloud session,
+in any repo, gets it. The script downloads a pinned commit of this folder;
+after changing the server, update `REV` in the setup script.
 
 The key is stored as a network secret for `api.openai.com` in the cloud
-environment, and the proxy adds it to each request. The repo's `.mcp.json`
-starts the server automatically.
+environment, and the proxy adds it to each request.
 
 ## On your own computer, for every project
 
