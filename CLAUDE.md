@@ -1,6 +1,6 @@
 # Working with ChatGPT
 
-This repo has a `chatgpt` MCP server (`tools/chatgpt-mcp`) with two tools:
+A `chatgpt` MCP server (from jcrid4/jarvis-app, `tools/chatgpt-mcp`) provides two tools:
 `ask_chatgpt` and `generate_image`. It calls OpenAI's API, which is billed
 pay-as-you-go against a small monthly budget, so use it only as described here.
 
